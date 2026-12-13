@@ -1,6 +1,6 @@
 # PeopleDesk AI
 
-[![CI](https://github.com/Divya0499/peopledesk-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Divya0499/peopledesk-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/aadityagupta01/peopledesk-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/aadityagupta01/peopledesk-ai/actions/workflows/ci.yml)
 
 **[Live demo](https://peopledesk-ai-zeta.vercel.app/login)** · log in with any demo account below (password `PeopleDesk@123`)
 
